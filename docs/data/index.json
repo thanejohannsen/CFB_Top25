@@ -1,5 +1,5 @@
 {
-  "current": "2026-regular-14",
+  "current": "2026-regular-15",
   "schema_version": 1,
   "seasons": [
     {
@@ -113,6 +113,17 @@
           "top1": "Georgia",
           "week": 14,
           "year": 2026
+        },
+        {
+          "content_hash": "sha256:d28c20eaf9fce95ee75d34a70aebcc60fa95c2890fcf55cea24427dcc8b3af51",
+          "generated_at": "2026-12-14T04:02:25Z",
+          "id": "2026-regular-15",
+          "label": "Week 15",
+          "path": "weeks/2026-regular-15.json",
+          "season_type": "regular",
+          "top1": "Georgia",
+          "week": 15,
+          "year": 2026
         }
       ],
       "year": 2026
@@ -134,5 +145,5 @@
       "year": 2025
     }
   ],
-  "updated_at": "2026-12-06T20:58:42Z"
+  "updated_at": "2026-12-14T04:02:25Z"
 }
